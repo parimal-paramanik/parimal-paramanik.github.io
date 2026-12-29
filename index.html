@@ -2,669 +2,284 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parimal</title>
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="https://kit.fontawesome.com/6f3f4b23f1.js" crossorigin="anonymous"></script>
-    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parimal Paramanik | AI Full Stack Developer</title>
+  <meta name="description" content="Parimal Paramanik, AI Full Stack Developer (MERN) with 3+ years of experience in agentic AI, payment integrations and ERP automation.">
+  <meta name="theme-color" content="#0b0f1a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
+  </script>
 </head>
 
 <body>
 
-    <nav id="main-nav">
-        <div class="max-width">
-            <div class="logo"><a href="#">Parimal Paramanik </a></div>
-            <ul class="menu" id="nav-menu">
-                <li> <a href="#home"> Home</a></li>
-                <li> <a href="#about"> About</a></li>
-                <li> <a href="#projects"> Projects</a></li>
-                <li> <a href="#github">GitHub</a></li>
-                <li> <a href="#skills"> Skills</a></li>
-                <li> <a href="#contact"> Contact</a></li>
-                <li class="nav-link resume" id="resume-button-1"><a href="./assets/Parimal-Paramanik-Resume.pdf"
-                        class="nav-link resume" id="resume-link-1" target="_blank" download>Resume </a> </li>
-<!--  -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">Parimal<span>.</span></a>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="assets/Parimal-Paramanik-Resume.pdf" download><i class="bx bx-download"></i> Resume</a>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><i class="bx bx-menu"></i></button>
+      </div>
+    </div>
+    <button class="rope" id="theme-toggle" type="button" aria-label="Pull to switch light or dark theme" title="Pull me"><i class="bx bx-moon"></i></button>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="pill"><span class="dot"></span> SDE-1 at Decorpot · Kolkata, India</p>
+          <h1>Hi, I'm <span class="grad">Parimal Paramanik</span></h1>
+          <p class="role">AI Full Stack Developer · <span id="typed">MERN / MEAN</span></p>
+          <p class="lead">I build production-grade web applications with MongoDB, Express, React and Node.js, plus agentic AI features, payment integrations and ERP automation.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">View my work <i class="bx bx-right-arrow-alt"></i></a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/parimal-paramanik" target="_blank" rel="noopener" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+            <a href="https://www.linkedin.com/in/parimal-paramanik-126176249/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="mailto:parimalradhe2015@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
+          </div>
+        </div>
+        <div class="portrait">
+          <img src="portimage/nedit.jpg" alt="Portrait of Parimal Paramanik" width="354" height="472">
+        </div>
+      </div>
+
+      <div class="wrap stats reveal">
+        <div><strong>3+</strong><span>Years of experience</span></div>
+        <div><strong>100+</strong><span>REST APIs built</span></div>
+        <div><strong>40+</strong><span>MERN / MEAN dashboards</span></div>
+        <div><strong>2-5M+</strong><span>Daily requests served</span></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <p class="eyebrow">About</p>
+        <h2>What I do</h2>
+        <p class="intro">AI Full Stack Developer with 3+ years of experience. I connect Large Language Model (LLM) APIs to Node.js backends, automate Enterprise Resource Planning (ERP) workflows, and ship them on AWS.</p>
+        <div class="grid grid-4">
+          <article class="card reveal"><i class="bx bx-bot"></i><h3>Agentic AI</h3><p>LLM features with tool calling and conversation memory that automate multi-step business tasks.</p></article>
+          <article class="card reveal"><i class="bx bx-credit-card"></i><h3>Payments</h3><p>PhonePe, Cashfree, Pine Labs, HDFC Snorkel and penny drop, with role-based approvals.</p></article>
+          <article class="card reveal"><i class="bx bx-cog"></i><h3>ERP Automation</h3><p>A Bill of Materials pipeline from upload and validation through approvals to factory dispatch.</p></article>
+          <article class="card reveal"><i class="bx bx-cloud"></i><h3>APIs &amp; Cloud</h3><p>REST APIs, indexed MongoDB schemas and AWS EC2 and S3 deployments.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <p class="eyebrow">Career</p>
+        <h2>Work experience</h2>
+        <div class="timeline">
+
+          <article class="job card reveal">
+            <div class="job-head">
+              <div><h3>Software Development Engineer 1</h3><p class="company">Decorpot · Kolkata, India</p></div>
+              <span class="date">Sept 2024 – Present</span>
+            </div>
+            <ul>
+              <li><b>Payment integration:</b> Integrated PhonePe, Cashfree, Pine Labs, HDFC Snorkel and penny drop verification, and automated 100% of ERP payment processing workflows with role-based approval hierarchies.</li>
+              <li><b>AI workflows:</b> Built agentic AI features using LLMs (OpenAI/Claude) with tool calling in Node.js, reducing manual effort by 75%.</li>
+              <li><b>AI calling:</b> Integrated Hooman Lab to enable AI-powered voice calling within business workflows.</li>
+              <li><b>ERP automation:</b> Architected a Bill of Materials pipeline, cutting manual headcount by 85% and production lead time by 55%.</li>
+              <li><b>API development:</b> Engineered 100+ REST APIs handling 2-5M+ daily requests, with queries under 200ms across 100M+ records.</li>
+              <li><b>Dashboards:</b> Built 40+ React dashboards, including Lead Builder, Service Ticket, Category Planner and BOM Completion, cutting page load time by 50%.</li>
+              <li><b>AWS deployment:</b> Managed EC2 and S3 for 3 production apps with 99.9% uptime and 20% lower cloud costs.</li>
             </ul>
-            <div class="menu-btn"><i class="fas fa-bars"></i></div>
-        </div>
-    </nav>
+          </article>
 
-
-    <!-- home section strart0 -->
-
-    <section class="nav-link home" id="home" class="home">
-        <div class="max-width">
-            <div class="home-content">
-                <div class="text-1">Hello, my name is</div>
-                <div class="text-2" id="user-detail-name">Parimal Paramanik</div>
-                <div class="text-3" id="user-detail-intro">I'm a <span class="panku"></span></div>
-                <a href="#contact">Get in touch</a>
-
-
+          <article class="job card reveal">
+            <div class="job-head">
+              <div><h3>Software Development Engineer</h3><p class="company">Prodigal AI · Delhi (Remote)</p></div>
+              <span class="date">Jun 2023 – Jun 2024</span>
             </div>
+            <ul>
+              <li><b>AI video generation:</b> Built a SaaS platform that generates short-form videos from text prompts, cutting production time by 70%.</li>
+              <li><b>AI video editor:</b> Developed a browser-based editor with auto-cuts, captions and templates using React and Node.js, serving 100+ users.</li>
+              <li><b>Instagram automation:</b> Automated content creation and scheduled video posting with the Meta Graph API and OAuth account linking.</li>
+              <li><b>Meta integration:</b> Integrated Meta APIs for authentication, publishing and insights, backed by MongoDB.</li>
+            </ul>
+          </article>
+
         </div>
-
-
+      </div>
     </section>
 
+    <section id="projects">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2>Featured <em>projects</em></h2>
+        </header>
 
+        <article class="work reveal">
+          <a class="work-shot" href="https://codemasterr.netlify.app/" target="_blank" rel="noopener" aria-label="Open Code Master live demo">
+            <span class="work-window">
+              <svg viewBox="130 40 1570 883" style="aspect-ratio: 1570 / 883" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/code%20master.png" width="1867" height="936"/></svg>
+              <span class="work-cover up" aria-hidden="true"><strong>Code Master</strong><small>View preview</small></span>
+              <span class="work-cover down" aria-hidden="true"><strong>Code Master</strong><small>View preview</small></span>
+            </span>
+          </a>
+          <div class="work-info">
+            <p class="work-kind"><span>01</span>AI developer tool</p>
+            <h3>Code Master</h3>
+            <p>Converts code between programming languages, with AI-assisted debugging and code quality assessment.</p>
+            <ul class="work-stack"><li>React</li><li>Node.js</li><li>Express</li><li>OpenAI API</li></ul>
+            <div class="work-links"><a href="https://codemasterr.netlify.app/" target="_blank" rel="noopener">Live demo <i class="bx bx-right-arrow-alt"></i></a><a href="https://github.com/parimal-paramanik/codeMaster" target="_blank" rel="noopener">Source code</a></div>
+          </div>
+        </article>
 
-    <!-- about section start    -->
+        <article class="work reveal">
+          <a class="work-shot" href="https://chatterease.netlify.app/" target="_blank" rel="noopener" aria-label="Open Chatterease live demo">
+            <span class="work-window">
+              <svg viewBox="590 159 1305 790" style="aspect-ratio: 1305 / 790" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><image href="assets/chatterease.png" width="1920" height="1080"/></svg>
+              <span class="work-cover up" aria-hidden="true"><strong>Chatterease</strong><small>View preview</small></span>
+              <span class="work-cover down" aria-hidden="true"><strong>Chatterease</strong><small>View preview</small></span>
+            </span>
+          </a>
+          <div class="work-info">
+            <p class="work-kind"><span>02</span>Real-time messaging</p>
+            <h3>Chatterease</h3>
+            <p>A chat platform with PDF and image sharing, secured by JWT authentication and Bcrypt password hashing.</p>
+            <ul class="work-stack"><li>React</li><li>Node.js</li><li>Socket.IO</li><li>MongoDB</li><li>Material UI</li></ul>
+            <div class="work-links"><a href="https://chatterease.netlify.app/" target="_blank" rel="noopener">Live demo <i class="bx bx-right-arrow-alt"></i></a><a href="https://github.com/parimal-paramanik/chatterease" target="_blank" rel="noopener">Source code</a></div>
+          </div>
+        </article>
 
-    <section class="about section" id="about" class="about">
-        <div class="nav-link about" class="max-with">
-            <h2 class="title">About me</h2>
-            <div class="about-content">
-                <div class="column left"><img class="home-img" src="./portimage/nedit.jpg" alt=""></div>
-                <div class="colume right">
-                    <div class="text" id="user-detail-name"> I'm Parimal and I'm a <span class="panku2"></span></div>
-                    <p id="user-detail-intro">
-                        Proactive full-stack web developer with a keen proficiency
-                        in generative AI, boasting a robust skill set encompassing
-                        JavaScript, Node.js, and React.js. Adept at crafting
-                        RESTful APIs, with a particular mastery in
-                        MongoDB.Collaborative team player with strong problem solving and communication abilities.
-                        Committed to
-                        delivering efficient and scalable web applications.
+        <article class="work reveal">
+          <a class="work-shot" href="https://e-xam-frontend.vercel.app/" target="_blank" rel="noopener" aria-label="Open Exam Master live demo">
+            <span class="work-window">
+              <svg viewBox="0 151 1680 888" style="aspect-ratio: 1680 / 888" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><image href="assets/exammster.png" width="1920" height="1080"/></svg>
+              <span class="work-cover up" aria-hidden="true"><strong>Exam Master</strong><small>View preview</small></span>
+              <span class="work-cover down" aria-hidden="true"><strong>Exam Master</strong><small>View preview</small></span>
+            </span>
+          </a>
+          <div class="work-info">
+            <p class="work-kind"><span>03</span>Online examinations</p>
+            <h3>Exam Master</h3>
+            <p>Admins manage courses, exams and members. Members take exams and view their scores.</p>
+            <ul class="work-stack"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Redux</li><li>Tailwind CSS</li></ul>
+            <div class="work-links"><a href="https://e-xam-frontend.vercel.app/" target="_blank" rel="noopener">Live demo <i class="bx bx-right-arrow-alt"></i></a><a href="https://github.com/parimal-paramanik/FortM_Frontend" target="_blank" rel="noopener">Source code</a></div>
+          </div>
+        </article>
 
-                    </p>
+        <article class="work reveal">
+          <a class="work-shot" href="https://chessly.netlify.app/" target="_blank" rel="noopener" aria-label="Open Chessly live demo">
+            <span class="work-window">
+              <svg viewBox="140 91 1660 850" style="aspect-ratio: 1660 / 850" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><image href="assets/chessly.png" width="1893" height="991"/></svg>
+              <span class="work-cover up" aria-hidden="true"><strong>Chessly</strong><small>View preview</small></span>
+              <span class="work-cover down" aria-hidden="true"><strong>Chessly</strong><small>View preview</small></span>
+            </span>
+          </a>
+          <div class="work-info">
+            <p class="work-kind"><span>04</span>Multiplayer chess</p>
+            <h3>Chessly</h3>
+            <p>Online chess with video calling, screen sharing and live chat. A group project built in four days.</p>
+            <ul class="work-stack"><li>Node.js</li><li>MongoDB</li><li>WebRTC</li><li>Socket.IO</li><li>Redis</li></ul>
+            <div class="work-links"><a href="https://chessly.netlify.app/" target="_blank" rel="noopener">Live demo <i class="bx bx-right-arrow-alt"></i></a><a href="https://github.com/parimal-paramanik/chessApp-group-prjoect-" target="_blank" rel="noopener">Source code</a></div>
+          </div>
+        </article>
 
-                    <button id="resume-button-2"><a href="./assets/Parimal-Paramanik-Resume.pdf"
-                            class="nav-link resume" id="resume-link-2" target="_blank" download>Download
-                            Resume</a></button>
-
-                </div>
-            </div>
-
-        </div>
+        <h3 class="sub">More projects</h3>
+        <ul class="index">
+          <li class="reveal"><h4>TaskMaster</h4><p>Kanban board to plan daily work, built solo in 5 days.</p><div><a href="https://taskmaasterr.netlify.app/" target="_blank" rel="noopener">Demo</a><a href="https://github.com/parimal-paramanik/TaskMaster" target="_blank" rel="noopener">Code</a></div></li>
+          <li class="reveal"><h4>Tutor Connect</h4><p>Students schedule appointments with tutors. Group project.</p><div><a href="https://6490828db952090b510531d5--cheery-pie-1dc9b0.netlify.app/" target="_blank" rel="noopener">Demo</a><a href="https://github.com/parimal-paramanik/TutorConnect" target="_blank" rel="noopener">Code</a></div></li>
+          <li class="reveal"><h4>Leadzen</h4><p>User directory with search and pagination on a Node.js API.</p><div><a href="https://leadzean.netlify.app/" target="_blank" rel="noopener">Demo</a><a href="https://github.com/parimal-paramanik/leadZen" target="_blank" rel="noopener">Code</a></div></li>
+          <li class="reveal"><h4>Chat Application</h4><p>Real-time chat with rooms and an admin page. Group project.</p><div><a href="https://incredible-selkie-67b697.netlify.app/signup.html" target="_blank" rel="noopener">Demo</a><a href="https://github.com/parimal-paramanik/online-chatting-application" target="_blank" rel="noopener">Code</a></div></li>
+          <li class="reveal"><h4>Catherine</h4><p>E-commerce site for women's clothing. Group project.</p><div><a href="https://magenta-strudel-e2e65f.netlify.app/" target="_blank" rel="noopener">Demo</a><a href="https://github.com/parimal-paramanik/construct-week-presentation" target="_blank" rel="noopener">Code</a></div></li>
+        </ul>
+      </div>
     </section>
 
-
-
-    <!-- projects section start -->
-
-
-    <section id="projects" class="nav-link projects" class="projects">
-        <div class="max-width" class="nav-link projects">
-            <h2 class="title"> My projects</h2>
-            <div class="carousel owl-carousel">
-
-
-
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/exammster.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title">Exam Master</h1>
-                        </div>
-                        <p class="project-description">This project is a full stack application for an exam system built using React.js , nodejs, Tailwind and Redux. It allows admins to create &  manage courses, exams, and members, while members can attempt exams and view their scores.
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : Node.js | Express.js | MongoDB
-                            |React.JS| Bcrypt | cors | JWT | CSS |Tailwind-css |
-                            Javascript | External CSS library
-                        </p>
-
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://e-xam-frontend.vercel.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/FortM_Frontend" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/kanban.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title">Kanbaan App</h1>
-                        </div>
-                        <p class="project-description">taskmaster in an online kanbaan board maker to utilize your daily
-                            schedules effectively build as a solo performer in a time span of 5 days.
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : Node.js | Express.js | MongoDB
-                            |React.JS| Bcrypt | cors | JWT | CSS |Encryptionjs |
-                            Javascript | External CSS library
-                        </p>
-
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://taskmaasterr.netlify.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/TaskMaster" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/chatterease.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title">chatterease</h1>
-                        </div>
-                        <p class="project-description">Chatterease is a cutting-edge online communication platform
-                            offering seamless real-time chat capabilities alongside advanced features for PDF and image
-                            sharing.
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : Node.js | Express.js | Socket.io
-                            |React.JS |MongoDB | Bcrypt | JWT | HTML | CSS |Encryptionjs |
-                            Javascript | External CSS library(MaterialUi)
-                        </p>
-
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://chatterease.netlify.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/chatterease" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/chessly.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title">Chessly</h1>
-                        </div>
-                        <p class="project-description">This project contains the functionality of chess
-                            play,screen-sharing, video
-                            calling and real-time chatting It is an Group project which was build in span of 4 days
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : Node.js | Express.js | MongoDB | WebRTC| Socket.io | Bcrypt | PassPort | cors | Redis | JWT HTML | CSS |
-                            Javascript | Bootsrap | External CSS library
-                        </p>
-
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://chessly.netlify.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/chessApp-group-prjoect-" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/code master.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title"> Code Master</h1>
-                        </div>
-                        <p class="project-description">Your Ultimate Code Transformation Toolkit converts code between different programming languages, performs seamless code debugging, and meticulously assesses the quality of your code.
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : React | Express | OpenAI |Nodejs | ChatGPT 
-                        </p>
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://codemasterr.netlify.app/"
-                                    target="_blank"><i style="font-size: 50px; color: aliceblue;"
-                                        class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/codeMaster" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="project-card" class="card">
-
-                    <div class="box">
-
-                        <img src="./assets/chatapp.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title">Chat Application</h1>
-                        </div>
-                        <p class="project-description">This Group project conatins the functionality of online real time
-                            chatting functionality with different room and admin page , built over a span of 4 days
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : HTML | CSS | Javascript | Bootsrap |
-                            External CSS library
-                        </p>
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://incredible-selkie-67b697.netlify.app/signup.html" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/online-chatting-application"
-                                    target="_blank" id="project-deployed-link"><i
-                                        style="font-size: 50px; color: aliceblue" class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="project-card" class="card">
-
-                    <div class="box">
-
-                        <img src="./assets/leadzen.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title">Leadzen App</h1>
-                        </div>
-                        <p class="project-description">Leadzen is a web application that fetches user data from a Node.js backend API and displays it in the browser using React as the frontend. The project provides pagination functionality and allows users to search for specific users.
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : Nodejs | MaterialUi | Javascript | expressjs | React | Api 
-                            External CSS library
-                        </p>
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://leadzean.netlify.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/leadZen"
-                                    target="_blank" id="project-deployed-link"><i
-                                        style="font-size: 50px; color: aliceblue" class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/feminine.png" alt="womenly">
-                        <div class="text">
-                            <h1 class="project-title">Catherine </h1>
-                        </div>
-                        <p class="project-description">womenly is an online shopping ecommerce website for womens clothing , and undergarmants.
-                             It is an Group project which was build in span of 4 days
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : Node.js | Express.js | MongoDB | WebRTC
-                            | PeerJS library | Socket.io | Bcrypt | PassPort | cors | Redis | JWT HTML | CSS |
-                            Javascript | Bootsrap | External CSS library
-                        </p>
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://magenta-strudel-e2e65f.netlify.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/construct-week-presentation?organization=parimal-paramanik&organization=parimal-paramanik"
-                                    target="_blank" id="project-deployed-link"><i
-                                        style="font-size: 50px; color: aliceblue" class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="project-card" class="card">
-
-                    <div class="box">
-                        <img src="./assets/tutorconnet_home.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title"> Tutor Connect</h1>
-                        </div>
-                        <p class="project-description">It is a full-stack web application designed to help students
-                            schedule appointments with tutors. A group project build in time span of 5 days.
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : React | MaterialUi | Javascript | Node
-                            | Express | MongoDB | OAuth | Bcrypt | JWT
-                        </p>
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://6490828db952090b510531d5--cheery-pie-1dc9b0.netlify.app/"
-                                    target="_blank"><i style="font-size: 50px; color: aliceblue;"
-                                        class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/TutorConnect" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- <div class="project-card" class="card">
-
-
-                    <div class="box">
-                        <img src="./assets/furniture.png" alt="">
-                        <div class="text">
-                            <h1 class="project-title"> Furnture.Com</h1>
-                        </div>
-                        <p class="project-description">This website gives you an online platform for shopping household
-                            things.
-                            furniture, bedsheets and curtains. It is an Solo project which was build in span of 4 days
-                        <p class="project-tech-stack">
-                            <spam style="font-weight: bold;">Tech-Stack</spam> : HTML | CSS | Javascript | Bootsrap
-                        </p>
-                        <div class="link-div">
-                            <div class="project-deployed-link">
-                                <a href="https://courageous-smakager-77b67d.netlify.app/" target="_blank"><i
-                                        style="font-size: 50px; color: aliceblue;" class='bx bxl-netlify'></i></a>
-                            </div>
-                            <div class="project-github-link">
-                                <a href="https://github.com/parimal-paramanik/superb-cause-2924" target="_blank"
-                                    id="project-deployed-link"><i style="font-size: 50px; color: aliceblue"
-                                        class='bx bxl-github'></i></a>
-                            </div>
-                        </div>
-
-                    </div>
-
-                </div> -->
-
-
-            </div>
+    <section id="skills">
+      <div class="wrap">
+        <p class="eyebrow">Toolbox</p>
+        <h2>Skills</h2>
+        <div class="grid grid-2">
+          <article class="card reveal"><h3>AI &amp; LLM</h3><ul class="tags"><li>Agentic AI</li><li>OpenAI API</li><li>Claude API</li><li>Tool Calling</li><li>Prompt Engineering</li><li>Embeddings</li><li>Vector Search</li><li>LangChain</li><li>MCP</li><li>AI Calling (Hooman Lab)</li></ul></article>
+          <article class="card reveal"><h3>Frontend</h3><ul class="tags"><li>React.js</li><li>Angular.js</li><li>Next.js</li><li>Redux Toolkit</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Material UI</li><li>Bootstrap</li></ul></article>
+          <article class="card reveal"><h3>Backend</h3><ul class="tags"><li>Node.js</li><li>Express.js</li><li>Microservices</li><li>GraphQL</li><li>REST APIs</li><li>Socket.IO</li><li>WebSockets</li><li>JWT</li><li>Bcrypt</li></ul></article>
+          <article class="card reveal"><h3>Payments</h3><ul class="tags"><li>PhonePe</li><li>Cashfree</li><li>Pine Labs</li><li>HDFC Snorkel</li><li>Penny Drop</li></ul></article>
+          <article class="card reveal"><h3>Languages &amp; Databases</h3><ul class="tags"><li>JavaScript (ES6+)</li><li>TypeScript</li><li>Python</li><li>MongoDB</li><li>Mongoose</li><li>SQL</li><li>Redis</li></ul></article>
+          <article class="card reveal"><h3>Cloud, DevOps &amp; Tools</h3><ul class="tags"><li>AWS EC2</li><li>S3</li><li>Lambda</li><li>CloudWatch</li><li>IAM</li><li>Firebase</li><li>Docker</li><li>Jenkins</li><li>CI/CD</li><li>Git</li><li>Bitbucket</li><li>JIRA</li><li>Postman</li></ul></article>
         </div>
+      </div>
     </section>
 
-
-
-
-
-
-    <!-- <----------STATS------->
-
-    <section id="github" class="github">
-        <div class="max-with">
-            <h2 class="title">GitHub Content</h2>
+    <section id="education">
+      <div class="wrap">
+        <p class="eyebrow">Learning</p>
+        <h2>Education &amp; certifications</h2>
+        <div class="grid grid-3">
+          <article class="card reveal"><span class="date">Jan 2025 – Jan 2028</span><h3>Bachelor of Computer Applications</h3><p>Koneru Lakshmaiah (KL) University, Guntur</p></article>
+          <article class="card reveal"><span class="date">Oct 2022 – Aug 2023</span><h3>Full Stack Web Development</h3><p>Masai School</p></article>
+          <article class="card reveal"><span class="date">Aug 2015 – Oct 2018</span><h3>Diploma in Electrical Engineering</h3><p>Bankura Govt. Polytechnic, West Bengal</p></article>
         </div>
-        <div id="stat">
-            <div>
-                <img class="ht1" id="github-stats-card"
-                    src='https://github-readme-stats.vercel.app/api?username=parimal-paramanik&count_private=true'>
-            </div>
-            <div>
-                <img class="ht1" id="github-top-langs"
-                    src='https://github-readme-stats.vercel.app/api/top-langs/?username=parimal-paramanik&theme=outrun'>
-            </div>
-            <div>
-                <img class="ht1" id="github-streak-stats"
-                    src='https://github-readme-streak-stats.herokuapp.com?user=parimal-paramanik&theme=radical&hide_border=true&border_radius=6.5&date_format=M%20j%5B%2C%20Y%5D'>
-            </div>
+        <div class="certs">
+          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1J8-WnTlU8CKLUfnQ-itOr0XGbXUAnVC9/view?usp=drive_link" target="_blank" rel="noopener"><i class="bx bx-award"></i> Full Stack Web Development certificate</a>
+          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1_KXyWRyGP5BmnifODJIspG4jal936jQr/view?usp=drive_link" target="_blank" rel="noopener"><i class="bx bx-award"></i> Prompt Engineering certificate</a>
         </div>
-
-        <div class="react-activity-calendar">
-            <script src="https://unpkg.com/github-calendar@latest/dist/github-calendar.min.js"></script>
-            <link rel="stylesheet"
-                href="https://unpkg.com/github-calendar@latest/dist/github-calendar-responsive.css" />
-
-            <div class="calendar react-activity-calenda">
-                Loading the data just for you.
-            </div>
-
-            <script>
-                GitHubCalendar(".calendar", "parimal-paramanik");
-                // or enable responsive functionality
-                GitHubCalendar(".calendar", "parimal-paramanik", { responsive: true });
-            </script>
-        </div>
-        </div>
-
-        </div>
+      </div>
     </section>
 
-    <!-- skils section start    -->
-
-    <section id="skills" class="skills">
-        <div class="nav-link skills" class="max-width">
-            <h2 class="title">My skills</h2>
-            <div id="skills-part">
-
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="HTML"
-                        src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg" />
-                    <h3 class="skills-card-name">HTML</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="CSS"
-                        src="https://www.vectorlogo.zone/logos/w3_css/w3_css-ar21.svg" />
-                    <h3 class="skills-card-name">CSS</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="JS"
-                        src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg" />
-                    <h3 class="skills-card-name">JavaScript</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="NODEJS"
-                        src="https://www.vectorlogo.zone/logos/nodejs/nodejs-ar21.svg" />
-                    <h3 class="skills-card-name">Node.js</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="React"
-                        src="https://www.vectorlogo.zone/logos/reactjs/reactjs-ar21.svg" />
-                    <h3 class="skills-card-name">React.js</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="EXPRESS"
-                        src="https://www.vectorlogo.zone/logos/expressjs/expressjs-ar21.svg" />
-                    <h3 class="skills-card-name">Express.js</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="SOCKET"
-                        src="https://www.vectorlogo.zone/logos/socketio/socketio-ar21.svg" />
-                    <h3 class="skills-card-name">socket.io</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="MONGO DB"
-                        src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg" />
-                    <h3 class="skills-card-name">Mongo DB</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="MYSQL"
-                        src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg" />
-                    <h3 class="skills-card-name">MySQL</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="Sequelize"
-                        src="https://www.vectorlogo.zone/logos/sequelizejs/sequelizejs-ar21.svg" />
-                    <h3 class="skills-card-name">Sequelize</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="REDIS"
-                        src="https://www.vectorlogo.zone/logos/redis/redis-ar21.svg" />
-                    <h3 class="skills-card-name">Redis</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="GH"
-                        src="https://www.vectorlogo.zone/logos/github/github-ar21.svg" />
-                    <h3 class="skills-card-name">Github</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="GIT"
-                        src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-ar21.svg" />
-                    <h3 class="skills-card-name">Tailwind CSS</h3>
-                </div>
-
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="POSTMAN"
-                        src="https://www.vectorlogo.zone/logos/getpostman/getpostman-ar21.svg" />
-                    <h3 class="skills-card-name">Postman</h3>
-                </div>
-                <div class="skills-card">
-                    <img class="skills-card-img" alt="TS"
-                        src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-ar21.svg" />
-                    <h3 class="skills-card-name">TypeScript</h3>
-                </div>
-
-
+    <section id="contact">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let's build <em>something</em></h2>
+          <p class="intro">Have a role or a project in mind? Send me a message.</p>
+        </header>
+        <div class="contact-card reveal">
+          <aside>
+            <h3>Contact details</h3>
+            <ul>
+              <li><a class="reach" href="mailto:parimalradhe2015@gmail.com"><i class="bx bx-envelope"></i><span><small>Email</small>parimalradhe2015@gmail.com</span></a></li>
+              <li><a class="reach" href="tel:+916294463369"><i class="bx bx-phone"></i><span><small>Phone</small>+91 6294463369</span></a></li>
+              <li><a class="reach" href="https://www.linkedin.com/in/parimal-paramanik-126176249/" target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i><span><small>LinkedIn</small>Parimal Paramanik</span></a></li>
+              <li><a class="reach" href="https://github.com/parimal-paramanik" target="_blank" rel="noopener"><i class="bx bxl-github"></i><span><small>GitHub</small>parimal-paramanik</span></a></li>
+              <li><div class="reach"><i class="bx bx-map"></i><span><small>Location</small>Kolkata, India</span></div></li>
+            </ul>
+          </aside>
+          <form action="https://formspree.io/f/xpzevvqg" method="POST">
+            <div class="field-row">
+            <label class="field"><input type="text" name="name" autocomplete="name" required placeholder=" "><span>Your name</span></label>
+            <label class="field"><input type="email" name="email" autocomplete="email" required placeholder=" "><span>Email address</span></label>
             </div>
-
-
+            <label class="field"><input type="tel" name="phone" autocomplete="tel" placeholder=" "><span>Phone (optional)</span></label>
+            <label class="field"><textarea name="message" rows="5" required placeholder=" "></textarea><span>Your message</span></label>
+            <button class="send" type="submit">Send message <i class="bx bx-right-arrow-alt"></i></button>
+          </form>
         </div>
-    </section>
-    <!-- contect section start  -->
-
-
-    <section class="nav-link contact" id="contact" class="contact">
-        <div class="max-with">
-            <h2 class="title"> Contact me</h2>
-            <div class="contact-content">
-                <div class="column left">
-
-
-                    <div class="icons">
-                        <div class="row">
-                            <i class="fas fa-user"> </i>
-                            <div class="info">
-                                <div class="head">Name</div>
-                                <div class="sub-title" id="user-detail-name">Parimal Paramanik</div>
-                            </div>
-
-                        </div>
-
-                        <div class="row">
-                            <a href="https://mail.google.com/mail/u/0/#inbox" target="blank"><i class="fas fa-envelope">
-                                </i></a>
-                            <div class="info">
-                                <div class="head">Email</div></a>
-                                <div class="sub-title" id="contact-email">parimalradhe2015@gmail.com</div>
-                            </div>
-
-                        </div>
-                        <div class="row">
-                            <a href="https://www.linkedin.com/in/parimal-paramanik-126176249/" target="blank"> <i
-                                    class="fa-brands fa-linkedin"></i></a>
-                            <div class="info">
-                                <div class="head">Linkedin</div>
-                                <div class="sub-title" id="contact-linkedin">Parimal Paramanik</div>
-                            </div>
-
-                        </div>
-                        <div class="row">
-                            <a href="https://github.com/parimal-paramanik" target="blank"> <i
-                                    class="fa-brands fa-github"></i></a>
-                            <div class="info">
-                                <div class="head" id="contact-github">GitHub</div>
-                                <div class="sub-title">parimal-paramanik</div>
-                            </div>
-
-                        </div>
-                        <div class="row">
-                            <a href=""> <i class="fa-solid fa-phone"></i></a>
-                            <div class="info">
-                                <div class="head">Mobile Number</div>
-                                <div class="sub-title" id="contact-phone">+91 6294463369</div>
-                            </div>
-
-                        </div>
-                        <div class="row">
-                            <i class="fa-solid fa-location-dot"></i>
-                            <div class="info">
-                                <div class="head">Adress</div>
-                                <div class="sub-title">Purulia , West Bengal</div>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="column right">
-                    <div class="text">Message me</div>
-                    <form action="https://formspree.io/f/xpzevvqg" method="POST">
-                        <div class="fields">
-                            <div class="field name">
-                                <input type="text" name="text" placeholder="Your name" required>
-                            </div>
-                            <div class="field Email">
-                                <input type="email" name="email" placeholder="Your email address" required>
-                            </div>
-
-                        </div>
-                        <div class="field ">
-                            <input type="text" name="text" placeholder="Your mobile number" required>
-                        </div>
-                        <div class="field textarea">
-                            <textarea name="text" cols="30" rows="10" placeholder="How can i help you....."
-                                required></textarea>
-                        </div>
-                        <div class="button ">
-                            <button type="submit">Send message</button>
-                        </div>
-                    </form>
-                </div>
-
-            </div>
-
-
-        </div>
+      </div>
     </section>
 
+  </main>
 
-    <!-- footer section starts -->
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Parimal Paramanik</div>
+  </footer>
 
-
-    <!-- <footer> -->
-    <footer class="end">
-        <div class="last-text">
-            <p> Created by parimal-paramanik <i style="color: skyblue;" class="fas fa-heart"></i> 2023 All Rights
-                Reserved. </p>
-        </div>
-        <div class="top">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-        </div>
-
-
-    </footer>
-    <!-- </footer> -->
-
-
-
-
-
-
-
-
-
-
-
-    <script src="index.js"> </script>
-
+  <script src="https://unpkg.com/lenis@1.3.32/dist/lenis.min.js"></script>
+  <script src="index.js"></script>
 </body>
 
 </html>
